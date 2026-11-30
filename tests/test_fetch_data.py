@@ -14,6 +14,22 @@ def history():
 
 
 class HistoryTests(unittest.TestCase):
+    @patch("fetch_data.time.sleep")
+    @patch("fetch_data.requests.get")
+    def test_universe_rejects_empty_source_without_cache(self, get, sleep):
+        # Regression guard: a transient empty ISIN response must not be
+        # published as a zero-stock dataset.
+        from fetch_data import fetch_stock_universe
+        from unittest.mock import Mock
+        response = Mock()
+        response.status_code = 200
+        response.text = "<html><body>temporarily unavailable</body></html>"
+        response.raise_for_status.return_value = None
+        get.return_value = response
+        with patch("builtins.open", side_effect=FileNotFoundError):
+            with self.assertRaises(RuntimeError):
+                fetch_stock_universe()
+
     def test_shared_index_padding_does_not_discard_valid_ticker(self):
         original = history()
         padded = original.reindex(pd.date_range("2026-08-30", periods=34))
