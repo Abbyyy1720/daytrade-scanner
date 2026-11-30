@@ -102,7 +102,7 @@ def fetch_stock_universe():
             for market in missing:
                 old_market = [row for row in stocks
                               if row.get("market") == market
-                              and re.fullmatch(r"\\d{4,6}[A-Z]?", str(row.get("code", "")))]
+                              and re.fullmatch(r"\d{4,6}[A-Z]?", str(row.get("code", "")))]
                 if len(old_market) < 300:
                     raise RuntimeError(f"備援清單 {market} 僅 {len(old_market)} 檔")
                 universe = [(code, name, m) for code, name, m in universe if m != market]
