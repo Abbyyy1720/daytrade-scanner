@@ -44,14 +44,28 @@ def fetch_stock_universe():
     universe = []
     industry_map = {}
     for market, url in urls.items():
+        table = None
+        for attempt in range(1, 4):
+            try:
+                res = requests.get(url, timeout=20, headers={
+                    "User-Agent": "Mozilla/5.0",
+                    "Accept": "text/html,application/xhtml+xml",
+                })
+                res.raise_for_status()
+                res.encoding = "big5"
+                soup = BeautifulSoup(res.text, "html.parser")
+                table = soup.find("table", {"class": "h4"}) or soup.find("table")
+                if table is not None:
+                    break
+                print(f"{market} 股票清單第 {attempt} 次回傳無表格，HTTP={res.status_code}，內容前 100 字={res.text[:100]!r}")
+            except Exception as exc:
+                print(f"{market} 股票清單第 {attempt} 次失敗：{exc}")
+            if attempt < 3:
+                time.sleep(5 * attempt)
+        if table is None:
+            print(f"{market} 清單來源持續不可用，稍後嘗試本地已發布清單備援")
+            continue
         try:
-            res = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
-            res.encoding = "big5"
-            soup = BeautifulSoup(res.text, "html.parser")
-            table = soup.find("table", {"class": "h4"}) or soup.find("table")
-            if not table:
-                print(f"{market} 清單抓取失敗：找不到表格")
-                continue
             count = 0
             for row in table.find_all("tr")[1:]:
                 cells = row.find_all("td")
@@ -74,7 +88,34 @@ def fetch_stock_universe():
                 count += 1
             print(f"{market} 普通股+ETF清單：{count} 檔")
         except Exception as e:
-            print(f"{market} 清單抓取失敗: {e}")
+            print(f"{market} 清單解析失敗: {e}")
+
+    # Only use an earlier published, complete universe when the official list
+    # source is unavailable. Never replace it with a tiny or empty list.
+    market_counts = {market: sum(1 for _, _, m in universe if m == market) for market in urls}
+    missing = [market for market, count in market_counts.items() if count < 300]
+    if missing:
+        try:
+            with open("data.json", encoding="utf-8") as cached:
+                old_data = json.load(cached)
+            stocks = old_data.get("stocks", [])
+            for market in missing:
+                old_market = [row for row in stocks
+                              if row.get("market") == market
+                              and re.fullmatch(r"\\d{4,6}[A-Z]?", str(row.get("code", "")))]
+                if len(old_market) < 300:
+                    raise RuntimeError(f"備援清單 {market} 僅 {len(old_market)} 檔")
+                universe = [(code, name, m) for code, name, m in universe if m != market]
+                universe.extend((str(row["code"]), str(row["name"]), market) for row in old_market)
+                for row in old_market:
+                    if row.get("isFinance"):
+                        industry_map[str(row["code"])] = "金融保險業"
+                print(f"{market} 官方清單不可用，已採用上一份正式資料的 {len(old_market)} 檔股票清單備援；新上市股票可能暫未包含")
+        except Exception as exc:
+            raise RuntimeError(f"官方股票清單與已發布備援均不可用，拒絕繼續：{exc}") from exc
+
+    if len(universe) < 1800:
+        raise RuntimeError(f"股票清單只有 {len(universe)} 檔，拒絕執行，避免把空資料寫入網站")
     return universe, industry_map
 
 def fetch_twse_foreign():
