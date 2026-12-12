@@ -6527,14 +6527,1478 @@
     "streak": 0,
     "date": "2026-12-12"
   },
+  "00400A": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00401A": {
+    "score": 59,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00402A": {
+    "score": 31,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00403A": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00404A": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00405A": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00406A": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00407A": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00408A": {
+    "score": 62,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00409A": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00410A": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00412A": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00413A": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00415A": {
+    "score": 40,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00416A": {
+    "score": 43,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00418A": {
+    "score": 40,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0050": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0051": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0052": {
+    "score": 62,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0053": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0055": {
+    "score": 62,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0056": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0057": {
+    "score": 37,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "0061": {
+    "score": 39,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006203": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006204": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006205": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006206": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006207": {
+    "score": 29,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "006208": {
+    "score": 66,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
   "00625K": {
-    "score": 27,
+    "score": 26,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00631L": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00632R": {
+    "score": 61,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00633L": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00634R": {
+    "score": 45,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00635U": {
+    "score": 41,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00636": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00636K": {
+    "score": 29,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00637L": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00638R": {
+    "score": 64,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00639": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00640L": {
+    "score": 31,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00641R": {
+    "score": 67,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00642U": {
+    "score": 59,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00643": {
+    "score": 30,
     "recommended": false,
     "streak": 0,
     "date": "2026-12-12"
   },
   "00643K": {
+    "score": 24,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00645": {
+    "score": 48,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00646": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00647L": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00648R": {
+    "score": 45,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00650L": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00651R": {
+    "score": 68,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00652": {
+    "score": 59,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00653L": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00654R": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00655L": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00656R": {
+    "score": 32,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00657": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00657K": {
+    "score": 33,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00660": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00661": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00662": {
+    "score": 65,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00663L": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00664R": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00665L": {
+    "score": 54,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00666R": {
+    "score": 70,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00668": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00668K": {
+    "score": 30,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00669R": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00670L": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00671R": {
+    "score": 54,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00673R": {
+    "score": 67,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00674R": {
+    "score": 60,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00675L": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00676R": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00678": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00680L": {
+    "score": 63,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00681R": {
+    "score": 48,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00682U": {
+    "score": 62,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00683L": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00684R": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00685L": {
+    "score": 65,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00686R": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00688L": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00689R": {
+    "score": 30,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00690": {
+    "score": 65,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00692": {
+    "score": 64,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00693U": {
+    "score": 26,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00700": {
+    "score": 54,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00701": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00702": {
+    "score": 21,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00703": {
     "score": 25,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00706L": {
+    "score": 40,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00707R": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00708L": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00709": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00710B": {
+    "score": 30,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00711B": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00712": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00713": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00714": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00715L": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00717": {
+    "score": 32,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00728": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00730": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00731": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00733": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00735": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00736": {
+    "score": 39,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00737": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00738U": {
+    "score": 54,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00739": {
+    "score": 41,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00752": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00753L": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00757": {
+    "score": 60,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00762": {
+    "score": 37,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00763U": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00770": {
+    "score": 29,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00771": {
+    "score": 31,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00775B": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00783": {
+    "score": 39,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00830": {
+    "score": 63,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00850": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00851": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00852L": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00861": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00865B": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00875": {
+    "score": 40,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00876": {
+    "score": 43,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00878": {
+    "score": 60,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00881": {
+    "score": 52,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00882": {
+    "score": 68,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00885": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00891": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00892": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00893": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00894": {
+    "score": 54,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00895": {
+    "score": 63,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00896": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00897": {
+    "score": 30,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00898": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00899": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00900": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00901": {
+    "score": 60,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00902": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00903": {
+    "score": 52,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00904": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00905": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00907": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00908": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00909": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00910": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00911": {
+    "score": 39,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00912": {
+    "score": 45,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00913": {
+    "score": 60,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00915": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00916": {
+    "score": 25,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00917": {
+    "score": 26,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00918": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00919": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00920": {
+    "score": 30,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00921": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00922": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00923": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00924": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00926": {
+    "score": 31,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00927": {
+    "score": 45,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00929": {
+    "score": 55,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00930": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00932": {
+    "score": 24,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00934": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00935": {
+    "score": 79,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "00936": {
+    "score": 33,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00938": {
+    "score": 41,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00939": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00940": {
+    "score": 48,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00941": {
+    "score": 61,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00943": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00944": {
+    "score": 27,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00945B": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00946": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00947": {
+    "score": 52,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00949": {
+    "score": 27,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00951": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00952": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00953B": {
+    "score": 31,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00954": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00956": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00960": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00961": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00962": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00963": {
+    "score": 24,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00964": {
+    "score": 26,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00965": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00971": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009800": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009801": {
+    "score": 40,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009802": {
+    "score": 68,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "009803": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009804": {
+    "score": 57,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009805": {
+    "score": 52,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009808": {
+    "score": 63,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009809": {
+    "score": 43,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00980A": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009810": {
+    "score": 23,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009811": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009812": {
+    "score": 25,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009813": {
+    "score": 29,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009816": {
+    "score": 75,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "009817": {
+    "score": 26,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009818": {
+    "score": 32,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009819": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00981A": {
+    "score": 46,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00981T": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009820": {
+    "score": 32,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009821": {
+    "score": 34,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009824": {
+    "score": 43,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009826": {
+    "score": 33,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009827": {
+    "score": 49,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009828": {
+    "score": 42,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009829": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00982A": {
+    "score": 47,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00982D": {
+    "score": 23,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00982T": {
+    "score": 71,
+    "recommended": true,
+    "streak": 1,
+    "date": "2026-12-12"
+  },
+  "009831": {
+    "score": 24,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "009832": {
+    "score": 38,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00983A": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00983D": {
+    "score": 35,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00984A": {
+    "score": 58,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00984D": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00985A": {
+    "score": 39,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00985B": {
+    "score": 51,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00986A": {
+    "score": 28,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00987A": {
+    "score": 43,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00988A": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00989A": {
+    "score": 29,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00990A": {
+    "score": 48,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00991A": {
+    "score": 45,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00991B": {
+    "score": 53,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00992A": {
+    "score": 36,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00993A": {
+    "score": 41,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00994A": {
+    "score": 56,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00995A": {
+    "score": 48,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00996A": {
+    "score": 50,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00997A": {
+    "score": 44,
+    "recommended": false,
+    "streak": 0,
+    "date": "2026-12-12"
+  },
+  "00999A": {
+    "score": 36,
     "recommended": false,
     "streak": 0,
     "date": "2026-12-12"
