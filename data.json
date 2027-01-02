@@ -1,5 +1,5 @@
 {
-  "updated": "2027/01/02 01:43",
+  "updated": "2027/01/02 15:50",
   "stocks": [
     {
       "code": "2634",
@@ -4419,7 +4419,7 @@
         9260
       ],
       "score": 72,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -6704,7 +6704,7 @@
         2910
       ],
       "score": 68,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -8404,7 +8404,7 @@
         5593
       ],
       "score": 66,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -8444,7 +8444,7 @@
         3889
       ],
       "score": 66,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -8484,7 +8484,7 @@
         6133
       ],
       "score": 66,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -8524,7 +8524,7 @@
         69
       ],
       "score": 66,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 1,
       "badge": "hot",
       "badgeLabel": "熱門",
@@ -10503,7 +10503,7 @@
         138
       ],
       "score": 64,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -11430,7 +11430,7 @@
         410
       ],
       "score": 63,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -12834,7 +12834,7 @@
         201
       ],
       "score": 62,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -15038,7 +15038,7 @@
         263241
       ],
       "score": 60,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -15077,7 +15077,7 @@
         121498
       ],
       "score": 60,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -16994,7 +16994,7 @@
         459
       ],
       "score": 59,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -17034,7 +17034,7 @@
         2887
       ],
       "score": 59,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -18393,7 +18393,7 @@
         22847
       ],
       "score": 58,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -20067,7 +20067,7 @@
         590
       ],
       "score": 57,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -21816,7 +21816,7 @@
         56
       ],
       "score": 56,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -21855,7 +21855,7 @@
         255465
       ],
       "score": 56,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -21894,7 +21894,7 @@
         3197
       ],
       "score": 56,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -23526,7 +23526,7 @@
         346
       ],
       "score": 55,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -23563,7 +23563,7 @@
         476
       ],
       "score": 55,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -23603,7 +23603,7 @@
         21448
       ],
       "score": 55,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -23642,7 +23642,7 @@
         12246
       ],
       "score": 55,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -25425,7 +25425,7 @@
         821
       ],
       "score": 54,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -25464,7 +25464,7 @@
         1293
       ],
       "score": 54,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -27870,7 +27870,7 @@
         9963
       ],
       "score": 53,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -27909,7 +27909,7 @@
         471
       ],
       "score": 53,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -30160,7 +30160,7 @@
         1155
       ],
       "score": 52,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -30199,7 +30199,7 @@
         3066
       ],
       "score": 52,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -30239,7 +30239,7 @@
         78495
       ],
       "score": 52,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -32204,7 +32204,7 @@
         5470
       ],
       "score": 51,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -35030,7 +35030,7 @@
         4282
       ],
       "score": 50,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -35068,7 +35068,7 @@
         5619
       ],
       "score": 50,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -35108,7 +35108,7 @@
         543
       ],
       "score": 50,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -35147,7 +35147,7 @@
         490
       ],
       "score": 50,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -35187,7 +35187,7 @@
         1864
       ],
       "score": 50,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -37790,7 +37790,7 @@
         39
       ],
       "score": 49,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -37828,7 +37828,7 @@
         6715
       ],
       "score": 49,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -37867,7 +37867,7 @@
         1019
       ],
       "score": 49,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -37906,7 +37906,7 @@
         2281
       ],
       "score": 49,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -37945,7 +37945,7 @@
         9879
       ],
       "score": 49,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41168,7 +41168,7 @@
         11962
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41207,7 +41207,7 @@
         240
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41245,7 +41245,7 @@
         1125
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41284,7 +41284,7 @@
         13
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41323,7 +41323,7 @@
         4340
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41362,7 +41362,7 @@
         422
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -41401,7 +41401,7 @@
         1474
       ],
       "score": 48,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44220,7 +44220,7 @@
         6541
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44259,7 +44259,7 @@
         10700
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44298,7 +44298,7 @@
         1405
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44336,7 +44336,7 @@
         4592
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44374,7 +44374,7 @@
         1392
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44413,7 +44413,7 @@
         1852
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44452,7 +44452,7 @@
         24518
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -44491,7 +44491,7 @@
         1887
       ],
       "score": 47,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47323,7 +47323,7 @@
         9631
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47362,7 +47362,7 @@
         21759
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47399,7 +47399,7 @@
         614
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47437,7 +47437,7 @@
         856
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47475,7 +47475,7 @@
         875
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -47514,7 +47514,7 @@
         336
       ],
       "score": 46,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50372,7 +50372,7 @@
         3868
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50410,7 +50410,7 @@
         27
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50450,7 +50450,7 @@
         455
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50489,7 +50489,7 @@
         520
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50528,7 +50528,7 @@
         253
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -50567,7 +50567,7 @@
         6496
       ],
       "score": 45,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53161,7 +53161,7 @@
         2037
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53199,7 +53199,7 @@
         1024
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53238,7 +53238,7 @@
         7648
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53276,7 +53276,7 @@
         654
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53316,7 +53316,7 @@
         1315
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53355,7 +53355,7 @@
         309
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53395,7 +53395,7 @@
         6136
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -53434,7 +53434,7 @@
         636
       ],
       "score": 44,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56674,7 +56674,7 @@
         662040
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56713,7 +56713,7 @@
         3426
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56751,7 +56751,7 @@
         494
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56790,7 +56790,7 @@
         1064
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56829,7 +56829,7 @@
         21
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56868,7 +56868,7 @@
         749
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56906,7 +56906,7 @@
         1
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56945,7 +56945,7 @@
         11742
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -56984,7 +56984,7 @@
         168
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57023,7 +57023,7 @@
         549
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57062,7 +57062,7 @@
         8866
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57101,7 +57101,7 @@
         475
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57140,7 +57140,7 @@
         275
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57179,7 +57179,7 @@
         2034
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -57218,7 +57218,7 @@
         4385
       ],
       "score": 43,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59603,7 +59603,7 @@
         32121
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59642,7 +59642,7 @@
         538
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59681,7 +59681,7 @@
         1364
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59720,7 +59720,7 @@
         279
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59758,7 +59758,7 @@
         155
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59796,7 +59796,7 @@
         3952
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59835,7 +59835,7 @@
         281
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59873,7 +59873,7 @@
         302
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59911,7 +59911,7 @@
         15795
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59950,7 +59950,7 @@
         198
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -59989,7 +59989,7 @@
         1085
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -60027,7 +60027,7 @@
         3784
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -60065,7 +60065,7 @@
         36159
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -60104,7 +60104,7 @@
         529
       ],
       "score": 42,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -62452,7 +62452,7 @@
         141
       ],
       "score": 41,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -62490,7 +62490,7 @@
         50
       ],
       "score": 41,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -62529,7 +62529,7 @@
         8178
       ],
       "score": 41,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -62568,7 +62568,7 @@
         2781
       ],
       "score": 41,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -62608,7 +62608,7 @@
         763
       ],
       "score": 41,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64669,7 +64669,7 @@
         1237
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64708,7 +64708,7 @@
         13453
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64747,7 +64747,7 @@
         6208
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64785,7 +64785,7 @@
         192
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64824,7 +64824,7 @@
         15694
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64863,7 +64863,7 @@
         50
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -64903,7 +64903,7 @@
         3855
       ],
       "score": 40,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67393,7 +67393,7 @@
         1
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67432,7 +67432,7 @@
         7647
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67471,7 +67471,7 @@
         485
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67508,7 +67508,7 @@
         3808
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67547,7 +67547,7 @@
         202
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67585,7 +67585,7 @@
         2742
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67624,7 +67624,7 @@
         133
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67664,7 +67664,7 @@
         17
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67703,7 +67703,7 @@
         677
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67742,7 +67742,7 @@
         324
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67781,7 +67781,7 @@
         247
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67821,7 +67821,7 @@
         1928
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67860,7 +67860,7 @@
         607
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67899,7 +67899,7 @@
         3298
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67937,7 +67937,7 @@
         5801
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -67976,7 +67976,7 @@
         753
       ],
       "score": 39,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69609,7 +69609,7 @@
         181
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69648,7 +69648,7 @@
         1813
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69686,7 +69686,7 @@
         4918
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69725,7 +69725,7 @@
         272
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69764,7 +69764,7 @@
         287
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69803,7 +69803,7 @@
         254
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69842,7 +69842,7 @@
         310
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -69881,7 +69881,7 @@
         261
       ],
       "score": 38,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71245,7 +71245,7 @@
         27
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71283,7 +71283,7 @@
         22463
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71322,7 +71322,7 @@
         0
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71361,7 +71361,7 @@
         216
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71401,7 +71401,7 @@
         15
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71440,7 +71440,7 @@
         130
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71478,7 +71478,7 @@
         111
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71517,7 +71517,7 @@
         186
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71555,7 +71555,7 @@
         3
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71594,7 +71594,7 @@
         94
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -71633,7 +71633,7 @@
         231
       ],
       "score": 37,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72603,7 +72603,7 @@
         1073
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72642,7 +72642,7 @@
         278
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72680,7 +72680,7 @@
         0
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72718,7 +72718,7 @@
         187
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72757,7 +72757,7 @@
         310
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72795,7 +72795,7 @@
         140
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72833,7 +72833,7 @@
         32
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -72871,7 +72871,7 @@
         448
       ],
       "score": 36,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74308,7 +74308,7 @@
         682
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74346,7 +74346,7 @@
         1525
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74385,7 +74385,7 @@
         1601
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74424,7 +74424,7 @@
         2981
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74462,7 +74462,7 @@
         139
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74501,7 +74501,7 @@
         982
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74540,7 +74540,7 @@
         1192
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74578,7 +74578,7 @@
         438
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74617,7 +74617,7 @@
         373
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74656,7 +74656,7 @@
         666
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74694,7 +74694,7 @@
         875
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -74732,7 +74732,7 @@
         2003
       ],
       "score": 35,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76483,7 +76483,7 @@
         51379
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76522,7 +76522,7 @@
         5
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76560,7 +76560,7 @@
         8
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76598,7 +76598,7 @@
         105
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76636,7 +76636,7 @@
         2903
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76675,7 +76675,7 @@
         22402
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76714,7 +76714,7 @@
         125
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76753,7 +76753,7 @@
         1286
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76792,7 +76792,7 @@
         1937
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -76829,7 +76829,7 @@
         608
       ],
       "score": 34,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78418,7 +78418,7 @@
         444
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78456,7 +78456,7 @@
         5379
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78494,7 +78494,7 @@
         179
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78533,7 +78533,7 @@
         963
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78572,7 +78572,7 @@
         443
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78610,7 +78610,7 @@
         491
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -78650,7 +78650,7 @@
         1184
       ],
       "score": 33,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80051,7 +80051,7 @@
         2344
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80090,7 +80090,7 @@
         5940
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80128,7 +80128,7 @@
         102
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80165,7 +80165,7 @@
         53
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80204,7 +80204,7 @@
         181
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -80243,7 +80243,7 @@
         287
       ],
       "score": 32,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -81715,7 +81715,7 @@
         1
       ],
       "score": 31,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -81752,7 +81752,7 @@
         1053
       ],
       "score": 31,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -81791,7 +81791,7 @@
         36
       ],
       "score": 31,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -81830,7 +81830,7 @@
         13
       ],
       "score": 31,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -83187,7 +83187,7 @@
         0
       ],
       "score": 30,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -83225,7 +83225,7 @@
         1
       ],
       "score": 30,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -83264,7 +83264,7 @@
         2
       ],
       "score": 30,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -83303,7 +83303,7 @@
         36087
       ],
       "score": 30,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -84625,7 +84625,7 @@
         147012
       ],
       "score": 29,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -84663,7 +84663,7 @@
         0
       ],
       "score": 29,
-      "scoreChange": -10,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -84702,7 +84702,7 @@
         1966
       ],
       "score": 29,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -84741,7 +84741,7 @@
         80
       ],
       "score": 29,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -84781,7 +84781,7 @@
         445
       ],
       "score": 29,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85746,7 +85746,7 @@
         98
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85785,7 +85785,7 @@
         437
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85823,7 +85823,7 @@
         248
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85860,7 +85860,7 @@
         37
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85899,7 +85899,7 @@
         48
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85937,7 +85937,7 @@
         263
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -85975,7 +85975,7 @@
         1216
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -86015,7 +86015,7 @@
         180
       ],
       "score": 28,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87256,7 +87256,7 @@
         42
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87295,7 +87295,7 @@
         3
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87333,7 +87333,7 @@
         31
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87371,7 +87371,7 @@
         175
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87409,7 +87409,7 @@
         941
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -87447,7 +87447,7 @@
         11259
       ],
       "score": 27,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88101,7 +88101,7 @@
         63
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88140,7 +88140,7 @@
         3
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88178,7 +88178,7 @@
         9
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88217,7 +88217,7 @@
         52
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88255,7 +88255,7 @@
         3
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -88293,7 +88293,7 @@
         32
       ],
       "score": 26,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89219,7 +89219,7 @@
         4
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89256,7 +89256,7 @@
         8
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89295,7 +89295,7 @@
         345
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89334,7 +89334,7 @@
         5
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89372,7 +89372,7 @@
         875
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -89410,7 +89410,7 @@
         165
       ],
       "score": 25,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90375,7 +90375,7 @@
         108
       ],
       "score": 24,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90413,7 +90413,7 @@
         70
       ],
       "score": 24,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90838,7 +90838,7 @@
         100
       ],
       "score": 23,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90876,7 +90876,7 @@
         89
       ],
       "score": 23,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90913,7 +90913,7 @@
         60
       ],
       "score": 23,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90950,7 +90950,7 @@
         613
       ],
       "score": 23,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -90989,7 +90989,7 @@
         2940
       ],
       "score": 23,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -91494,7 +91494,7 @@
         16451
       ],
       "score": 22,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -91801,7 +91801,7 @@
         399
       ],
       "score": 21,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -91839,7 +91839,7 @@
         34
       ],
       "score": 21,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -92417,7 +92417,7 @@
         4870
       ],
       "score": 18,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -92454,7 +92454,7 @@
         273
       ],
       "score": 18,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -92569,7 +92569,7 @@
         317
       ],
       "score": 17,
-      "scoreChange": null,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
@@ -92684,7 +92684,7 @@
         0
       ],
       "score": 16,
-      "scoreChange": -30,
+      "scoreChange": 0,
       "streakDays": 0,
       "badge": "watch",
       "badgeLabel": "觀察",
